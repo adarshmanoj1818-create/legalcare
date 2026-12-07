@@ -1,0 +1,7 @@
+build/
+dist/
+nbproject/private/
+web/Assets/Files/**/*
+!web/Assets/Files/**/.gitkeep
+*.log
+.DS_Store
